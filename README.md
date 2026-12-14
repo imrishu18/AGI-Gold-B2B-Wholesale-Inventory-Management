@@ -290,7 +290,7 @@ npm run test:coverage
 npm run test:watch
 ```
 
-The default backend test command runs the configured unit and integration suites. The separate regression suite in `src/tests/final-boss/` is outside those configurations' test discovery patterns.
+The default backend test command runs the configured unit and integration suites. 
 
 **Admin website**
 
@@ -335,7 +335,7 @@ The backend package exposes dedicated verification scripts in addition to its au
 | `npm run verify:stock-reservations` | Reconcile active reservations with reserved quantities and check inventory invariants |
 | `npm run test:postman` | Execute the Postman API collection with Newman |
 
-Run database verification against an isolated test database containing synthetic test records. The authentication verifier requires `TEST_VERIFY_EMAIL`, and the order and stock verifiers require `TEST_VERIFY_MARKER`. All three import `scripts/databaseVerification.ts`; restore this shared helper before executing them. The reservation reconciliation command uses a safely named test database or an isolated in-memory replica set when a suitable test URI is unavailable.
+Run database verification against an isolated test database containing synthetic test records. The authentication verifier requires `TEST_VERIFY_EMAIL`, and the order and stock verifiers require `TEST_VERIFY_MARKER`. The reservation reconciliation command uses a safely named test database or an isolated in-memory replica set when a suitable test URI is unavailable.
 
 For Newman, start the backend against a dedicated test database, import the [Postman collection](backend/postman/hardware-wholesale.postman_collection.json), configure `baseUrl` and the test credentials and workflow variables used by the collection, then export a local environment file to `backend/postman/local.postman_environment.json`. This environment file is not included in the source archive. Keep credentials and tokens out of version control. Run `npm run test:postman` from `backend/` after configuring the environment.
 
