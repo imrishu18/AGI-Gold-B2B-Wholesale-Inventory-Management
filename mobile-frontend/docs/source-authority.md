@@ -1,0 +1,59 @@
+# Source Authority
+
+## Mobile frontend PRD
+Path: D:\hardware\mobile\docs\reference\HARDWARE_MOBILE_FRONTEND_PRD.md
+SHA-256: 75f3dfc1f944a15900c26a77ed4c4227a6878e6132926b8c0ba6b6de1d007146
+
+## Master PRD
+Path: D:\hardware\hardware_wholesale_master_prd.md
+SHA-256: 5100ee7479d55fa4916cf66fce16a29092285a3caee565df7b4fc212a3292e13
+
+## DESIGN.md
+Path: D:\hardware\backend\docs\DESIGN.md
+SHA-256: e8445d5513941c40613e6306a34b497b0b978df93e6e9722aca53baa795c5f9a
+
+## STITCH_MOBILE_HANDOFF.md
+Path: D:\hardware\backend\docs\STITCH_MOBILE_HANDOFF.md
+SHA-256: 6e0d3d3d4eb9f3c37f355d301c8887cbd88913b98cbab84bf0b87753ee7430b6
+
+## Backend final-boss report
+Path: D:\hardware\backend\docs\backend-final-boss-report.md
+SHA-256: 7bd9c21f25dfae3bf6ef42e45f7c18bbb284268aeceef6e4e8c94b693e963ac9
+
+## Stitch PNG directory
+Path: D:\hardware\backend\docs\ui2.0
+SHA-256 manifest hash: 8236481b7a037a3778882af77106d8d3d2f08f6731a79c66851af793ff9a49cc
+Manifest:
+```text
+0975d09e2a480f3173a501b5c9453be3f57d75091dec15c090569235ca03b66d  01-splash.png
+11c96fbd7fccf9dfd008fe9cfe3a5029528dbbf3f6eddd506917e0fd3c2811bd  02-role-selection.png
+476f77f49c6e44cea6f42a1949fc29f64410e6fdc30226f0ae6e6d71b27f6169  03-customer-login.png
+bc7ae6de4c638ac8a2c9ffbf98dfa7aa6249514ccf3ac3ebe7c6aeba1235837d  04-customer-signup.png
+fc4af8615e2af9b164a775d37f553ea9dc4e7ef4e127b7da4ec2c8add55ae6eb  05-salesperson-login.png
+6c9a02e2605929162392587c714f045251761b8a72c4bced6d4cbc2e4303ef8b  06-salesperson-signup.png
+24bb567583532225803a863c7f92fa5315e37cd28742c7b43fea923df7f3ea57  07-forgot-password.png
+4534da35a75a1556eeeeab80ac5767a73cadc3512094a26b2806431497b48764  08-otp-verification.png
+cd3dada18aa61f9d0d4995c54b1f50144b764c8eb26f84c50327232e856861dd  09-reset-password.png
+b47183b06d2ec8a9c84e2dc260c7794793bb1baafc163acd94c1c1a1f0c99cc6  10-salesperson-pending-approval.png
+8669f54c13f3574d2194bbc920dbb427c1ccea5ed0f3db4c2b46ed393e8b198b  11-blocked-salesperson-state.png
+ccb757e4b8212f0e69e374123d28c2837ba7913cc38540dcf9cfcdfa4a93d3fd  12-customer-home.png
+4bc5bad84a7b723de83b628358952302d99c1982e7b21938fec85b897ed48f24  13-salesperson-home.png
+ccdf8cf27497fdfc138944e86b28c7e3361112763bbd88ff9665cf57ac865803  14-customer-product-listing.png
+d161e2c43cf5343484337c28d3e43e6dd3a66cebe3e06577bf3eee8337b8252e  15-salesperson-product-listing.png
+435c95d518b81cdac922f0f30ae8d5c8b279435d4e19ae5354e55edc4bc606cf  16-customer-product-detail.png
+92acba13cf0c0395210915eccf53019df2b19a1a00f13679fb08a06702fbf60e  17-salesperson-product-detail.png
+75d10923a092c7b6e871b4bc501f937ad43ce01776feb2cbf578d3e4c62c5ba8  18-customer-cart.png
+ea75d8b57e76ddb824be9f96412bff48ccd558e99db41c988e8ef3343a052569  19-salesperson-cart-without-selected-customer.png
+e696ac2dd71a996d71c91f68a3015547f8c2516875ec0aa066f2207e873e845b  20-salesperson-customer-search-selection.png
+5fd16366bb04079fae16489e84276117f91402975760ee85440a4e37ec206511  21-salesperson-cart-with-selected-customer.png
+cb5cd6139b7b10aa178701e39e39f303eb475de681f1ebcd7c3593b6739e0d2a  22-customer-order-success.png
+1c11911988fdcd6ac543f60c625f0983c1a19c0b8e26fd7fc049b538e9fa02b4  23-salesperson-order-success.png
+2ec3bd8b922ed3ff614a4feb1be821fa6f5aed62bb2330ec12957f3030fbc93f  24-customer-orders-list.png
+78125517f68c185ded0cb2e4a8a9c4146e024931ebf486057562d24afefa759e  25-salesperson-orders-list.png
+4250d44611bd207f1d410c1db1e0bd64e7406c2db444db62994604f9385f5e18  26-order-detail.png
+c53dfb9ba64cd7223015f7c6d4bafa581bf972a6b4602e12f838d8c9f3695919  27-notifications.png
+a329019d12872d0bcd111089b9097c7cc6f758a2fe654e9cc772c69cd94e96f6  28-customer-profile.png
+b3c947b1e31b805ef5dd7434f45edb309ac371c1b774a456044c25029851682c  29-edit-customer-profile.png
+f173f98dad2ff64a633d71334a67fbab4625a9d287edfae3f8efbde28fe02fb4  30-salesperson-profile.png
+cd3c7a567df7a7f58bfa6673c1a1c29f409cf62bf473b4162d6c4194512ccf75  31-logout-confirmation-modal.png
+```

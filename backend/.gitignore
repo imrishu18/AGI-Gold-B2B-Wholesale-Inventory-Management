@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Logs and test artifacts
+*.log
+logs/
+coverage/
+.jest-cache/
+
+# Local uploads and temporary files
+uploads/
+tmp/
+temp/
+*.tmp
+
+# Database exports / local databases
+*.sql
+*.dump
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+
+# Local API client environments
+postman/*local*environment*.json
+
+# Non-backend planning, UI handoff, screenshots, and reports
+hardware_wholesale_master_prd.md
+docs/ui2.0/
+docs/STITCH_MOBILE_HANDOFF.md
+docs/DESIGN.md
+docs/*report*.md
+
+# Frontend apps should live outside the backend deployment commit
+admin/
+mobile/
+frontend/
+web/

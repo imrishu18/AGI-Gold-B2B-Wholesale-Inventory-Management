@@ -1,0 +1,15 @@
+import type { RequestHandler } from "express";
+import { createCustomerOrder,createSalespersonOrder,getOrder,listOrders,updateOrderStatus,updatePayment,updateQuantities,uploadInvoice } from "../services/order.service";
+import { successResponse } from "../utils/apiResponse";
+import { AppError } from "../utils/appError";
+import { asyncHandler } from "../utils/asyncHandler";
+const user=(req:Parameters<RequestHandler>[0])=>{if(!req.user)throw new AppError("Authentication required",401);return req.user;};
+export const customerOrder=asyncHandler(async(req,res)=>successResponse(res,"Order placed successfully",{order:await createCustomerOrder(user(req).id)},201));
+export const salespersonOrder=asyncHandler(async(req,res)=>successResponse(res,"Order placed successfully",{order:await createSalespersonOrder(user(req).id,req.body.customerId)},201));
+export const adminOrders=asyncHandler(async(req,res)=>{const r=await listOrders(req.query);return successResponse(res,"Orders retrieved successfully",{orders:r.orders},200,r.meta);});
+export const myOrders=asyncHandler(async(req,res)=>{const u=user(req),r=await listOrders(req.query,{role:u.role,id:u.id});return successResponse(res,"Orders retrieved successfully",{orders:r.orders},200,r.meta);});
+export const orderDetail=asyncHandler(async(req,res)=>successResponse(res,"Order retrieved successfully",{order:await getOrder(req.params.orderId as string,user(req))}));
+export const statusUpdate=asyncHandler(async(req,res)=>successResponse(res,"Order status updated successfully",{order:await updateOrderStatus(req.params.orderId as string,req.body.orderStatus,req.body.adminNote)}));
+export const paymentUpdate=asyncHandler(async(req,res)=>successResponse(res,"Payment status updated successfully",{order:await updatePayment(req.params.orderId as string,req.body.paymentStatus)}));
+export const quantityUpdate=asyncHandler(async(req,res)=>successResponse(res,"Order quantities updated successfully",{order:await updateQuantities(req.params.orderId as string,req.body.items,req.body.updatedAt)}));
+export const invoiceUpload=asyncHandler(async(req,res)=>{if(!req.file)throw new AppError("Invoice file is required",400);return successResponse(res,"Invoice uploaded successfully",{order:await uploadInvoice(req.params.orderId as string,req.file)});});
